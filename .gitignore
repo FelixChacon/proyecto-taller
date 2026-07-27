@@ -1,0 +1,13 @@
+# Archivos de entorno y base de datos
+api-backend/.env
+db-data/
+
+# Archivos de sistema y editores
+.DS_Store
+.idea/
+.vscode/
+
+# Asegurar que sub-dependencias no suban si se instalaran fuera de Docker
+api-backend/vendor/
+spa-frontend/node_modules/
+spa-frontend/dist/

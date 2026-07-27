@@ -2,6 +2,7 @@
 
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ProductController;
 
 Route::get('/user', function (Request $request) {
     return $request->user();
@@ -10,7 +11,9 @@ Route::get('/user', function (Request $request) {
 Route::get('/estado', function () {
     return response()->json([
         'status' => 'Conectado',
-        'mensaje' => 'La API del taller está respondiendo perfectamente',
+        'mensaje' => 'La API del taller esta respondiendo perfectamente',
         'fecha' => now()->toIso8601String()
     ]);
 });
+
+Route::apiResource('products', ProductController::class);
